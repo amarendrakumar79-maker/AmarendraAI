@@ -34,3 +34,5 @@ The Worker keeps the Gemini key server-side. The app stores the latest Gemini in
 
 ## Security and cost notes
 This initial prototype endpoint is publicly reachable. Before sharing the APK with other people, add per-user authentication and rate limiting. Do not treat an API URL or an embedded mobile token as a secret. Gemini and Cloudflare free-tier quotas and model availability can change; usage beyond free quotas may incur charges.
+
+Cloudflare build trigger: dependency manifest no longer requires the unavailable workers-types package.
