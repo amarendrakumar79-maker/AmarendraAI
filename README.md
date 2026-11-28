@@ -12,3 +12,5 @@ Android voice assistant prototype with Hindi speech recognition and text-to-spee
 See [worker/README.md](worker/README.md) for deployment steps.
 
 **Before building:** Replace the placeholder Worker URL in `app/src/main/java/com/amarendra/ai/MainActivity.kt` with your deployed `/chat` endpoint.
+
+Cloudflare Workers Builds connection check: trigger initial deployment from the configured feature branch.
