@@ -78,8 +78,7 @@ export default {
     if (previousId) body.previous_interaction_id = previousId;
 
     try {
-      // Express Mode endpoint accepts an AI Studio API key via x-goog-api-key.
-      const upstream = await fetch("https://aiplatform.googleapis.com/v1beta1/locations/global/interactions", {
+      const upstream = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
         method: "POST",
         headers: {
           "content-type": "application/json",
